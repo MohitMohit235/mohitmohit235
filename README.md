@@ -139,20 +139,24 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
 - Android App Development – Udemy
 - Mobile App Development Internship – ElevanceSkills
 
----
-
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohitMohit235&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMohit235&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=MohitMohit235&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6D406&icon_color=D6D406&text_color=FFFFFF&ring_color=D6D406&include_all_commits=true&count_private=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohitMohit235&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMohit235&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6D406&text_color=FFFFFF&langs_count=8" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=MohitMohit235&hide_border=true&background=0D1117&ring=D6D406&fire=D6D406&currStreakLabel=D6D406&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=D6D406&dates=999999" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MohitMohit235&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=10" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=D6D406&height=2&section=footer" width="100%" />
+</p>
 
 ## Connect With Me
 
