@@ -160,7 +160,7 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
   <a href="https://github.com/MohitMohit235">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/mohit">
+  <a href="https://linkedin.com/in/mohit-prajapati-android">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:mohitprajapatisingh2002@gmail.com">
