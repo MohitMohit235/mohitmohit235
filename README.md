@@ -139,34 +139,29 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
 - Android App Development – Udemy
 - Mobile App Development Internship – ElevanceSkills
 
+---
+
 ## GitHub Statistics
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=MohitMohit235&show_icons=true&hide=commits,contribs&hide_rank=true&theme=transparent&bg_color=0D1117&title_color=D6D406&icon_color=D6D406&text_color=FFFFFF&border_color=D6D406" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMohit235&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=D6D406&text_color=FFFFFF&border_color=D6D406" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=MohitMohit235&background=0D1117&ring=D6D406&fire=D6D406&currStreakLabel=D6D406&sideLabels=D6D406&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMohit235&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=D6D406&text_color=FFFFFF" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=MohitMohit235&background=0D1117&ring=D6D406&fire=D6D406&currStreakLabel=D6D406&sideLabels=D6D406&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohitMohit235&bg_color=0D1117&color=D6D406&line=D6D406&point=D6D406&area=true&area_color=D6D406&title_color=D6D406&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohitMohit235&bg_color=0D1117&color=D6D406&line=D6D406&point=FFFFFF&area=true&area_color=D6D406&title_color=D6D406&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=D6D406&height=2&section=footer" width="100%" />
-</p>
-
+---
 
 ## Connect With Me
 
 <p align="center">
   <a href="https://github.com/MohitMohit235">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/mohit">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:mohitprajapatisingh2002@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
