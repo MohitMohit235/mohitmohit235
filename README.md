@@ -148,9 +148,9 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
   <img width="49%" src="https://streak-stats.demolab.com?user=MohitMohit235&background=0D1117&ring=D6D406&fire=D6D406&currStreakLabel=D6D406&sideLabels=D6D406&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999&hide_border=true" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohitMohit235&bg_color=0D1117&color=D6D406&line=D6D406&point=D6D406&area=true&area_color=D6D406&title_color=D6D406&hide_border=true" />
-</p>
+</p> -->
 
 ---
 
