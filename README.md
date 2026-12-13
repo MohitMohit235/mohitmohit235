@@ -175,7 +175,7 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal
 My goal is to become a **Full Stack Cross-Platform Mobile App Developer** by combining modern mobile technologies with backend development to build scalable, secure, and impactful applications.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=36BCF7&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing" alt="Animated Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=D6D406&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing" alt="Animated Footer" />
 </p>
 
 <p align="center">
