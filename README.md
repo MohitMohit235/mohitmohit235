@@ -8,6 +8,7 @@
 <p align="center">
   Building modern, scalable and user-friendly mobile applications.
 </p>
+
 ---
 
 ## About Me
